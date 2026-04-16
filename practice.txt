@@ -1,0 +1,4 @@
+Hello World!
+This is a sample file.
+It contains numbers like 123 and symbols #, @!
+Hello again.
